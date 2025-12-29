@@ -1,0 +1,10 @@
+Collecting gitpython
+  Downloading GitPython-3.1.36-py3-none-any.whl (189 kB)
+     ------------------------------------ 189.5/189.5 kB 822.3 kB/s eta 0:00:00
+Collecting gitdb<5,>=4.0.1
+  Downloading gitdb-4.0.10-py3-none-any.whl (62 kB)
+     ---------------------------------------- 62.7/62.7 kB 3.5 MB/s eta 0:00:00
+Collecting smmap<6,>=3.0.1
+  Downloading smmap-5.0.1-py3-none-any.whl (24 kB)
+Installing collected packages: smmap, gitdb, gitpython
+Successfully installed gitdb-4.0.10 gitpython-3.1.36 smmap-5.0.1
